@@ -1,6 +1,12 @@
 {
   "version": 1,
   "skills": {
+    "competitor-product-monitor": {
+      "source": "tinyfish-io/tinyfish-cookbook",
+      "sourceType": "github",
+      "skillPath": "skills/competitor-update/SKILL.md",
+      "computedHash": "9d02548a10cdcec0d82df6afc7cc3f657190638ba55a30c35fa393ae6a0aab26"
+    },
     "tinyfish-social-listening": {
       "source": "tinyfish-io/tinyfish-cookbook",
       "sourceType": "github",
