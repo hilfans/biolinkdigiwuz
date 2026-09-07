@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "tinyfish-social-listening": {
+      "source": "tinyfish-io/tinyfish-cookbook",
+      "sourceType": "github",
+      "skillPath": "skills/tinyfish-social-listening/SKILL.md",
+      "computedHash": "e2ba46b0cde3e38cdc9209e15ed427af125f597aaad7800f29ce6931e67fb61f"
+    }
+  }
+}
